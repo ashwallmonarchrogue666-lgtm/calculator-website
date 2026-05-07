@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20230627/pngtree-a-mesmerizing-3d-rendering-of-a-blue-fantasy-wallpaper-featuring-dynamic-image_3686856.jpg");
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: white;
+}
+h1 {
+    text-align: center;
+    text-shadow: 0 0 10px cyan;
+}
+
+p {
+    width: 70%;
+    margin: 15px auto;
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.image-container {
+    text-align: center;
+    margin: 20px;
+    display:flexbox;
+    justify-content: center;
+}
+
+img {
+    border-radius: 10px;
+    box-shadow: 0 0 15px cyan;
+    display: block;
+    margin: 0 auto;
+}

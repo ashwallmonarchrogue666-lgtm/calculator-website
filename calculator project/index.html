@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div class="navbar">
+    <h2 class="logo">⚡ Quantum</h2>
+
+    <div class="nav-links">
+        <a href="index.html">Calculator</a>
+        <a href="index2.html">History</a>
+    </div>
+</div>
+
+<body>
+
+<!-- Particle Background -->
+<canvas id="particles"></canvas>
+
+<div class="dashboard">
+
+    <h1>⚡ Quantum Calculator</h1>
+
+    <!-- Calculator -->
+    <div class="calculator">
+        <input type="text" id="display" disabled>
+
+        <div class="buttons">
+            <button onclick="append('1')">1</button>
+            <button onclick="append('2')">2</button>
+            <button onclick="append('3')">3</button>
+            <button class="operator" onclick="append('+')">+</button>
+
+            <button onclick="append('4')">4</button>
+            <button onclick="append('5')">5</button>
+            <button onclick="append('6')">6</button>
+            <button class="operator" onclick="append('-')">-</button>
+
+            <button onclick="append('7')">7</button>
+            <button onclick="append('8')">8</button>
+            <button onclick="append('9')">9</button>
+            <button class="operator" onclick="append('*')">×</button>
+
+            <button onclick="append('0')">0</button>
+            <button onclick="append('/')">÷</button>
+            <button class="equal" onclick="calculate()">=</button>
+            <button onclick="clearDisplay()">C</button>
+        </div>
+    </div>
+
+    <!-- Story Section -->
+    <div class="panel">
+        <h2>📜 Evolution of Calculators</h2>
+        <button id="historyBtn">ACCESS DATA</button>
+
+        <div id="historySection" class="hidden">
+            <p>🔹 Abacus – first counting tool used thousands of years ago.</p>
+            <p>🔹 Pascaline – early mechanical calculator (1600s).</p>
+            <p>🔹 Electronic calculators – fast and accurate (1900s).</p>
+            <p>🔹 Modern AI systems – powerful digital computation.</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

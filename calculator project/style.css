@@ -1,0 +1,123 @@
+/* Particle background */
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: black;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    color: #00f7ff;
+}
+
+/* Layout */
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Title */
+h1 {
+    text-shadow: 0 0 10px #00f7ff, 0 0 30px #00f7ff;
+}
+
+/* Panels */
+.calculator, .panel {
+    background: rgba(0,0,0,0.6);
+    border: 1px solid #00f7ff;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 0 15px #00f7ff;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 24px;
+    background: black;
+    color: #00ffcc;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+/* Buttons grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+}
+
+/* Buttons */
+button {
+    height: 60px;
+    border-radius: 10px;
+    border: 1px solid #00f7ff;
+    background: transparent;
+    color: #00f7ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00f7ff;
+    color: black;
+    box-shadow: 0 0 15px #00f7ff;
+}
+
+.operator {
+    border-color: orange;
+}
+
+.equal {
+    background: #00ffcc;
+    color: black;
+}
+
+/* Hidden */
+.hidden {
+    display: none;
+}
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: rgba(0,0,0,0.8);
+    border-bottom: 1px solid #00f7ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+}
+
+/* Logo */
+.logo {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+/* Links */
+.nav-links a {
+    color: #00f7ff;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    text-shadow: 0 0 10px #00f7ff;
+}
+.navbar {
+    backdrop-filter: blur(10px);
+}
